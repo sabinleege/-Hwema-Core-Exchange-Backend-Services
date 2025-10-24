@@ -1,0 +1,29 @@
+{
+  "name": "@hwema/local-runner",
+  "version": "0.1.0",
+  "private": true,
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "clean": "rimraf dist",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "start": "node dist/index.js",
+    "dev": "ts-node src/index.ts"
+  },
+  "dependencies": {
+    "@hwema/common": "*",
+    "@hwema/matching-engine": "*",
+    "@hwema/trade-execution": "*",
+    "@hwema/market-data": "*",
+    "@hwema/order-gateway": "*",
+    "@hwema/wallet-service": "*",
+    "ts-node": "^10.9.2",
+    "axios": "^1.7.7"
+  },
+  "devDependencies": {
+    "typescript": "^5.6.3",
+    "rimraf": "^5.0.10",
+    "@types/node": "^22.7.6"
+  }
+}

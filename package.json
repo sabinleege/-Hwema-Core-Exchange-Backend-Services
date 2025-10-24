@@ -1,0 +1,22 @@
+{
+  "name": "hwema-core-exchange",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Hwema Core Exchange - local monorepo implementation (in-memory bus)",
+  "workspaces": [
+    "packages/*",
+    "services/*",
+    "apps/*"
+  ],
+  "scripts": {
+    "build": "npm run -ws --if-present build",
+    "clean": "npm run -ws --if-present clean",
+    "start": "npm --workspace apps/local-runner run start",
+    "dev": "npm --workspace apps/local-runner run dev",
+    "typecheck": "npm run -ws --if-present typecheck"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "packageManager": "npm@10.8.2"
+}
